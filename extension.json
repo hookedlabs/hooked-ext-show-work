@@ -1,19 +1,16 @@
 {
-  "id": "example",
-  "label": "Example",
-  "version": "0.1.0",
+  "id": "show-work",
+  "label": "Show your work",
+  "version": "1.0.0",
   "api": 1,
-  "description": "A starting point for a hooked extension: a page, a setting, a tool and a session menu action.",
-  "icon": "zap",
+  "description": "Gives sessions show_image, show_video and show_audio: screenshots, recordings and audio shown in the conversation.",
+  "icon": "image",
   "default": true,
-  "page": {
-    "key": "example",
-    "order": 200
-  },
-  "desktop": { "view": "view" },
+  "toolsWhen": "showWork",
   "contributes": {
-    "sessionMenu": [
-      { "id": "example-note", "label": "Add a note", "icon": "zap", "post": "note", "when": "any" }
-    ]
+    "settingsSection": {
+      "title": "Show your work",
+      "order": 5
+    }
   }
 }
